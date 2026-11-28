@@ -11,12 +11,36 @@
       "continue": true
     },
     {
-      "has": [{ "type": "host", "value": "realtors.amplifybrands.io" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "realtors.amplifybrands.io"
+        }
+      ],
       "src": "/",
       "dest": "/realtor.html",
       "continue": true
     },
-    { "handle": "filesystem" },
-    { "src": "/([^/.]+)/?$", "dest": "/$1.html" }
+    {
+      "src": "/option-a/?",
+      "status": 308,
+      "headers": {
+        "Location": "https://thenarrativeframework.com/"
+      }
+    },
+    {
+      "src": "/narrative-framework(/.*)?",
+      "status": 308,
+      "headers": {
+        "Location": "https://thenarrativeframework.com/"
+      }
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/([^/.]+)/?$",
+      "dest": "/$1.html"
+    }
   ]
 }
