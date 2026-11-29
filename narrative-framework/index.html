@@ -69,7 +69,8 @@
     .steps8 li { display:flex; align-items:center; gap:8px; padding:5px 7px; font:800 12px/1.1 var(--body); text-transform:uppercase; animation:hl 24s infinite; animation-delay:calc(var(--i) * 3s); }
     .steps8 em { color:var(--red); font:900 17px/1 var(--display); font-style:normal; min-width:20px; }
     @keyframes hl { 0%, 12% { background:var(--ink); color:var(--paper); } 12.5%, 100% { background:transparent; color:var(--ink); } }
-    @media (prefers-reduced-motion:reduce) { .scene, .steps8 li, .wave b, .rec i { animation:none; } .scene.s3 { opacity:1; } }
+    @keyframes scenefade { 0% { opacity:0; } 2% { opacity:1; } 11.5% { opacity:1; } 12.5% { opacity:0; } 100% { opacity:0; } }
+    @media (prefers-reduced-motion:reduce) { .scene { animation-name:scenefade; } .wave b, .rec i { animation:none; } .wave b { transform:scaleY(.6); } }
     .brand { white-space:nowrap; } .brand b { font-size:.6em; margin-left:2px; align-self:flex-start; }
     @media (max-width:560px) { .tnf { transform:none; } .viz { height:210px; } .site-header .brand { font-size:22px; } }
     .portrait { margin:0; max-width:490px; box-shadow:14px 14px 0 var(--acid); border:2px solid var(--paper); } .portrait img { display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; }
