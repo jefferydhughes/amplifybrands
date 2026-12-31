@@ -28,7 +28,7 @@ amplifybrands/
 │
 │  ── THE SITE (deploys to Vercel from this root) ──
 ├── index.html           # The website. HTML + CSS + JS, all inline, one file.
-├── narrative-framework/ # thenarrativeframework.com: The Narrative Framework™ page. Deployed as its own Vercel project (Root Directory = narrative-framework).
+├── narrative-framework/ # thenarrativeframework.com: The Narrative Framework™ agency site, 11 static pages (prebuilt). Deployed as its own Vercel project (Root Directory = narrative-framework).
 ├── site.webmanifest     # PWA manifest (name, theme color, app icons).
 ├── vercel.json          # Static config: clean URLs + security headers.
 ├── assets/              # Favicons, app icons, OG image. Served at /assets/*.
